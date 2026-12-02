@@ -1,0 +1,24 @@
+{
+  "name": "toegang-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "test": "node --test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "nodemailer": "7.0.12",
+    "pg": "8.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.9",
+    "@types/nodemailer": "7.0.4",
+    "@types/pg": "8.15.6",
+    "typescript": "5.9.3"
+  }
+}
